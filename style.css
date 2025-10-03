@@ -1,0 +1,153 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    Font-Family: Poppins, sans-serif;
+}
+
+body{
+   background-color:  #1A1A1A; 
+   color:white ;
+   width: 100%;
+   overflow: hidden;
+}
+
+button:hover{
+    background-color:  rgba(43,39,41, 0.7);
+}
+button:active{
+    transform: scale(90%);
+}
+
+.kiri h1{
+    background: linear-gradient(to right,  #5F30F8 ,#FC8867);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.kiri p{
+    color: darkgrey;
+}
+.bg::after{
+    background-color: #1A1A1A;
+    overflow: hidden;
+    height: 100vh;
+    content: "";
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    width: 450px;
+    height: 400px;
+    background: radial-gradient(
+                circle at bottom right,
+                rgba(95, 48, 248, 0.6) 0%,
+                rgba(252, 136, 103, 0.5) 70%, 
+                transparent 100%);
+    filter: blur(80px);
+    z-index:0;
+}
+
+.navbar{
+    display: flex;
+    justify-content:space-around;
+    align-items: center;
+    margin-top:50px ;
+
+}
+
+.btn{
+    display: flex;
+    transition: all 0.15s ease;
+    
+   
+}
+
+
+.btn1{
+    width: 50px;
+    height: 50px;
+    margin: 10px;
+    background-color:  #2D272A;
+    border-radius: 10%;
+    color: white;
+    backdrop-filter: blur(10px);
+    border: 1px solid #2D272A;
+}
+
+p{
+    width: 350px;
+}
+
+.card{
+    background-color:  rgba(33,33,33, 0.6);
+    color: white;
+    max-width: calc(25% - 19px);
+    height: auto;
+    padding: 20px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    flex: 0 0 auto;
+    flex-shrink: 0;
+}
+
+.stars {
+  margin: 10px 0;
+}
+
+.star {
+  font-size: 20px;
+  color: #ffcc00;
+}
+
+.star.gray {
+  color: #555;
+}
+
+.profile {
+  margin-top: 15px;
+}
+
+.profile img {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.profile h3 {
+  margin: 10px 0 5px;
+  font-size: 18px;
+}
+
+.profile span {
+  font-size: 14px;
+  color: #aaa;
+}
+
+.card p{
+    max-width: 250px;
+    font-size: 12px;
+}
+
+.crd {
+    margin-top: 50px;
+    overflow-x: scroll;
+    overflow-y: hidden;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-direction: row;
+    scrollbar-width: none;
+    gap: 20px;
+    width: 100%;
+    max-height: 400px;
+    scroll-behavior: smooth;
+    padding : 0 50px;
+}
